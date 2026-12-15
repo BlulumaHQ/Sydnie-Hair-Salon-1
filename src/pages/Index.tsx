@@ -1,8 +1,7 @@
 import { Link } from "react-router-dom";
 import SEO from "@/components/SEO";
 import OfferBand from "@/components/OfferBand";
-import { SITE } from "@/lib/site";
-import modelImg from "@/assets/hair-model.jpg";
+import HomeHero from "@/components/HomeHero";
 import cutImg from "@/assets/salon-services.jpg";
 import nailsImg from "@/assets/nail-services.jpg";
 import spaImg from "@/assets/hero-spa.jpg";
@@ -22,37 +21,7 @@ const Index = () => {
         description="Sydnie Hair Salon & Day Spa is a fictional salon created as a Bluluma design case study: haircuts, color, styling, extensions, nails and spa treatments in a fashion-editorial design."
       />
 
-      {/* Masthead */}
-      <section className="wrap pt-8">
-        <div className="flex flex-wrap justify-between gap-3 pb-2 text-[11px] font-semibold uppercase tracking-[0.25em] text-smoke">
-          <span>Issue Nº {new Date().getFullYear() - Number(SITE.since)} · Est. {SITE.since}</span>
-          <span>Hair Salon &amp; Day Spa</span>
-        </div>
-        <h1 className="text-center text-[25vw] font-semibold leading-[0.8] tracking-[-0.04em] md:text-[240px] lg:text-[300px]">SYDNIE</h1>
-      </section>
-
-      {/* Cover */}
-      <section className="wrap grid gap-7 pb-24 pt-8 md:pb-32 lg:grid-cols-12">
-        <div className="flex flex-col justify-between gap-8 lg:col-span-3">
-          <p className="serif text-[34px] leading-[1.12]">
-            Relax. Refresh. <em className="text-champagne">Renew.</em>
-          </p>
-          <p className="text-[15px] leading-relaxed text-smoke">
-            Your visit will leave you glowing inside and out. Color, cuts, styling, extensions and spa care — since {SITE.since}.
-          </p>
-          <Link to="/contact-us" className="btn-gold self-start">Book an Appointment</Link>
-        </div>
-        <img src={modelImg} alt="Model with glossy, styled brunette hair" className="h-[520px] w-full object-cover md:h-[720px] lg:col-span-6" />
-        <div className="flex flex-col gap-7 lg:col-span-3">
-          <img src={cutImg} alt="Stylist finishing a cut" className="h-[300px] w-full object-cover md:h-[380px]" />
-          <div className="flex flex-col gap-3.5 border-t border-graphite pt-5 text-[15px]">
-            <span className="label">In this issue</span>
-            <span>Independent stylists &amp; colorists</span>
-            <span>Nail technicians &amp; aesthetician</span>
-            <span>Wigs, extensions &amp; hairpieces</span>
-          </div>
-        </div>
-      </section>
+      <HomeHero />
 
       {/* Story */}
       <section className="bg-ivory py-24 text-ink md:py-32">
