@@ -6,9 +6,11 @@ import colorImg from "@/assets/salon-services.jpg";
 import spaImg from "@/assets/hero-spa.jpg";
 import salonImg from "@/assets/hero-salon.jpg";
 
-// Hero 工廠 — H03 Kinetic Statement. Header is sticky (76px) above the hero.
+// Hero 工廠 — H03 Kinetic Statement. Header is sticky (76px) above the hero, not over it.
+// Hero round 2 sizes: phone max(440, min(560, 100svh − 196)); tablet min(70svh, 640);
+// laptop/desktop min(80svh, 750), capped at 100svh − 140 so the next section peeks, never under 460.
 const HERO_H =
-  "h-[max(460px,min(560px,calc(100svh-196px)))] md:h-[min(70svh,640px)] lg:h-[max(480px,min(80svh,750px,calc(100svh-196px)))]";
+  "h-[max(440px,min(560px,calc(100svh-196px)))] md:h-[min(70svh,640px)] lg:h-[max(460px,min(80svh,750px,calc(100svh-140px)))]";
 
 type StatementProps = {
   issue: string;
